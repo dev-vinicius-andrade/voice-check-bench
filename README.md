@@ -1,3 +1,11 @@
+<div align="center">
+
+<a href="https://buymeacoffee.com/andradev.io"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee"></a>
+
+If you support my work and want to keep me motivated to continue developing useful open source tools, consider [buying me a coffee](https://buymeacoffee.com/andradev.io) and also leave a GitHub star. ⭐
+
+</div>
+
 # Voice Check Bench
 
 A local web app that records your voice in the browser, measures what makes it unclear (level, noise, hum, tone balance per octave, sibilance, consistency) and suggests ReaPlugs settings (ReaGate, ReaEQ, ReaComp, plus De-Esser and the Wave XLR lowcut) for Elgato Wave Link. A guided session compares raw takes at three mic distances with a take through your current Wave Link effects, and a small Python tool can write the suggested settings straight into Wave Link.
